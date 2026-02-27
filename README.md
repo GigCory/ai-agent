@@ -1,14 +1,27 @@
-运行方法
+# How to Run
 
-首先请确保你已经安装了 uv，如果没有的话，请按以下页面的要求安装：
+## 1. Install uv
+
+First, make sure you have installed **uv**.  
+If you haven't installed it yet, please follow the official guide:
 
 https://docs.astral.sh/uv/guides/install-python/
 
-然后在当前目录下，新建一个叫做 .env 的文件，输入以下内容：
+## 2. Configure Environment Variables
+
+In the current directory, create a file named `.env` and add the following content:
+
 
 OPENROUTER_API_KEY=xxx
-xxx 就是你在 OpenRouter 上配好的 API Key。如果你不用 OpenRouter，那直接改下代码，换个别的 baseUrl 就行了。
 
-确保 uv 已经安装成功后，进入到当前文件所在目录，然后执行以下命令即可启动：
+Replace `xxx` with your API key from OpenRouter.
+
+If you are not using OpenRouter, you can modify the code and change the `baseUrl` to your preferred provider.
+
+## 3. Run the Project
+
+After confirming that `uv` is installed successfully, navigate to the project directory and run:
 
 uv run agent.py snake
+
+The program will then start.
